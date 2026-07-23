@@ -105,19 +105,19 @@ namespace WP2_PROJECT
             switch (departmentName.ToLower())
             {
                 case "human resources":
-                    dashboardPath = "~/HR_BY_Omar_Oudeh/Dashboard.aspx";
+                    dashboardPath = "~/HR_Management/Dashboard.aspx";
                     break;
                 case "marketing":
-                    dashboardPath = "~/Marketing_BY_Ammar_ALZoubi/Dashboard.aspx";
+                    dashboardPath = "~/Marketing/Dashboard.aspx";
                     break;
                 case "sales":
-                    dashboardPath = "~/Stores_Management_BY_MHD_ALSaleh/Dashboard.aspx";
+                    dashboardPath = "~/Stores_Management/Dashboard.aspx";
                     break;
                 case "warehouses":
-                    dashboardPath = "~/Warehouses_BY_Shereen_Shikhalshabab/Dashboard.aspx";
+                    dashboardPath = "~/Warehouses_Management/Dashboard.aspx";
                     break;
                 case "product management":
-                    dashboardPath = "~/Products_Management_BY_Ranim_ALHamwi/Dashboard.aspx";
+                    dashboardPath = "~/Products_Management/Dashboard.aspx";
                     break;
                 default:
                     ShowMessage("Your department (" + departmentName + ") is not linked to a specific dashboard.", "error");
